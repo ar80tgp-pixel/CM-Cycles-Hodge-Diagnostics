@@ -1,11 +1,14 @@
-# CM Cycles and Hodge-Theoretic Lattice Diagnostics
+# Research Publications
 
-This public repository publishes the research draft **“Representation-Theoretic Decomposition, Frame Sensitivity, and Integral Saturation of CM Cycles in H²,²(E³)”**.
+This public repository publishes research drafts on Hodge-theoretic lattice diagnostics and prime localization.
 
 ## Contents
 
-- `CM_Cycles_H22_E3.pdf` — attached research draft
+- [`Hodge conjecture.pdf`](Hodge%20conjecture.pdf) — representation-theoretic decomposition and integral saturation of CM cycles in H²,²(E³)
+- [`exact_prime_localization_cleaned.pdf`](exact_prime_localization_cleaned.pdf) — expository synthesis of prime localization and Riemann zeta mechanics
 
 ## Abstract
 
-We formulate a diagnostic framework for testing Hodge-type obstructions and Z-saturation of complex multiplication (CM) cycles in H²,²(E³) under an S₃-symmetry action. The framework decomposes rational Hodge cohomology into symmetric and regular-type sectors, constructs refined frame projectors, and combines central saturation, frame shearing, CM-cycle saturation, and cross-block gluing indices with an exact SymPy/SNF verification protocol.
+The Hodge-theoretic draft formulates a diagnostic framework for testing Hodge-type obstructions and Z-saturation of CM cycles under an S₃-symmetry action.
+
+The prime-localization draft consolidates Riemann zeta mechanics, exact midpoint and Möbius identities, damping diagnostics, non-circularity considerations, and reproducible audit protocols. It explicitly does not claim a proof of the Riemann Hypothesis.
