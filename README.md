@@ -6,6 +6,7 @@ This public repository publishes research drafts on Hodge-theoretic lattice diag
 
 - [`Hodge conjecture.pdf`](Hodge%20conjecture.pdf) — representation-theoretic decomposition and integral saturation of CM cycles in H²,²(E³)
 - [`exact_prime_localization_cleaned.pdf`](exact_prime_localization_cleaned.pdf) — expository synthesis of prime localization and Riemann zeta mechanics
+- [`Matrix_Division_Unified_Reference.pdf`](Matrix_Division_Unified_Reference.pdf) — matrix division, pseudoinverse methods, explicit zero-padding, and worked linear algebra problems
 
 ## Abstract
 
